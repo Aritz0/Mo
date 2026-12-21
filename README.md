@@ -1,93 +1,97 @@
-<div align="center">
 
-# 🚀 Mo
+Mo
 
-**Proyecto web desarrollado con Laravel · 2º DAW**
+Breve descripción de qué es Mo, cuál es su propósito principal y qué problema resuelve en una o dos líneas.
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-8.3-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+Tabla de contenidos
 
-[Instalación](#-instalación) • [Tecnologías](#️-tecnologías) • [Autor](#-autor)
+1. Características
+2. Tecnologías utilizadas
+3. Requisitos previos
+4. Instalación y configuración
+5. Uso
+6. Flujo de trabajo con Git
+7. Estructura del proyecto
+8. Contribución
+9. Licencia
 
-</div>
+Características
 
----
+• Funcionalidad principal 1: Descripción breve de lo que hace.
+• Funcionalidad principal 2: Descripción breve de lo que hace.
+• Funcionalidad principal 3: Descripción breve de lo que hace.
 
-## ⚙️ Instalación
+Tecnologías utilizadas
 
-### 1. Clonar el repositorio
+• Lenguaje / Framework: Ej. Python, JavaScript, React, Node.js
+• Base de datos: Ej. PostgreSQL, MongoDB, SQLite
+• Herramientas / Otros: Ej. Docker, Git
 
-```bash
-git clone https://github.com/Aritz0/Mo.git
+Requisitos previos
+
+Antes de comenzar, asegúrate de tener instalado en tu entorno local:
+• Git (versión 2.x o superior)
+• [Lenguaje/Entorno, ej. Node.js v18+ / Python 3.10+]
+• [Gestor de paquetes, ej. npm / pip]
+
+Instalación y configuración
+
+1. Clona este repositorio en tu máquina local:bash
+git clone https://github.com/tu-usuario/Mo.git
+Usa el código con precaución.
+2. Accede al directorio del proyecto:bash
 cd Mo
-```
-
-### 2. Instalar dependencias
-
-```bash
-composer install
-
-# Opcional: compilar assets
+Usa el código con precaución.
+3. Instala las dependencias necesarias:bash
+# Ejemplo con npm o pip (ajusta según tu proyecto)
 npm install
-npm run build
-```
-
-### 3. Configurar el entorno
-
-```bash
+Usa el código con precaución.
+4. Configura las variables de entorno (si aplica):bash
 cp .env.example .env
-php artisan key:generate
-```
+Usa el código con precaución.
+Edita el archivo .env con tus propias credenciales y configuraciones.
 
-> 💡 En el CMD de Windows usa `copy .env.example .env`.
+Uso
 
-### 4. Configurar la base de datos
+Para iniciar Mo en modo desarrollo, ejecuta:
+bash
+# Ejemplo de comando de arranque
+npm run dev
+Usa el código con precaución.
+(Añade aquí ejemplos de uso, comandos principales o capturas de pantalla si es una aplicación visual).
 
-Crea una base de datos llamada `mo` y edita el archivo `.env`:
+Flujo de trabajo con Git
 
-```env
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=mo
-DB_USERNAME=root
-DB_PASSWORD=root
-```
+Este repositorio sigue un flujo estándar basado en ramas para mantener el historial limpio:
+1. Crea una rama a partir de main para tu nueva funcionalidad o corrección:bash
+git checkout -b feature/nombre-de-la-funcionalidad
+Usa el código con precaución.
+2. Verifica el estado de tus archivos modificados:bash
+git status
+Usa el código con precaución.
+3. Prepara y confirma (commit) tus cambios con un mensaje descriptivo:bash
+git add .
+git commit -m "feat: añade nueva funcionalidad en Mo"
+Usa el código con precaución.
+4. Sube tus cambios al repositorio remoto:bash
+git push -u origin feature/nombre-de-la-funcionalidad
+Usa el código con precaución.
+5. Abre un Pull Request hacia la rama main para revisión.
 
-> ⚠️ Ajusta el usuario y la contraseña a los de tu servidor local.
+Estructura del proyecto
 
-### 5. Ejecutar las migraciones
+Mostrar código
+Descargar SVG del diagrama
 
-```bash
-php artisan migrate
-```
+Contribución
 
-### 6. Arrancar el servidor
+Las contribuciones son bienvenidas. Si deseas colaborar:
+1. Haz un Fork del proyecto.
+2. Crea tu rama (git checkout -b fix/error-detectado).
+3. Haz Commit de tus cambios (git commit -m 'fix: corrige error').
+4. Haz Push a la rama (git push origin fix/error-detectado).
+5. Abre un Pull Request.
 
-```bash
-php artisan serve
-```
+Licencia
 
-La aplicación estará en **http://localhost:8000**.
-
-> Con Apache de UniServerZ, accede a `http://localhost/Mo/public`.
-
-## 🛠️ Tecnologías
-
-- **Backend:** Laravel, PHP
-- **Base de datos:** MySQL / MariaDB
-- **Control de versiones:** Git y GitHub
-
-## 👤 Autor
-
-**Aritz0** · [Perfil de GitHub](https://github.com/Aritz0)
-
----
-
-<div align="center">
-
-Hecho con ❤️ como proyecto de 2º DAW
-
-</div>
+Este proyecto está bajo la Licencia MIT. Consulta el archivo LICENSE para más detalles.
